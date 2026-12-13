@@ -2,6 +2,8 @@
 
 Muhammed Efe (interr) Erdoğan, erdoganefe400@gmail.com
 
+For ExploitsFromHeaven Zine #1: [LINK_HERE]
+
 This is a basic code to check if xmlrpc is left unauthorized.
 
 ## How It Works
